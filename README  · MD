@@ -1,0 +1,40 @@
+# Interior Wall Painting Services Dubai
+
+Single-page SEO landing page targeting the keyword **"interior wall painting services dubai"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Luxury, animated page with a 1000+ word semantic article |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Lists the page for search engines |
+| `README.md` | This guide |
+
+## Folder Structure
+
+```
+wall-painting-dubai/
+├── index.html
+├── robots.txt
+├── sitemap.xml
+└── README.md
+```
+
+## Setup
+
+1. Replace `https://yourdomain.com/` in `index.html`, `robots.txt` and `sitemap.xml` with your real domain.
+2. Images are embedded inside `index.html`, so no separate `images/` folder is needed.
+
+3. Upload all files to the root of your hosting (for example `public_html/`).
+4. Submit `https://yourdomain.com/sitemap.xml` in Google Search Console.
+
+## SEO Notes
+
+- One `<h1>` with the main keyword, followed by semantic `<h2>` and `<h3>` headings.
+- The keyword "interior wall painting services dubai" appears in the title, meta description, headings, image alt text and body content.
+- The article is over 1000 words and covers related topics such as finishes, climate, process, colour and FAQs.
+- Images are embedded as SVG data URIs, so they load instantly with no external requests. They use descriptive `alt` text and explicit `width` and `height`.
+- The only outbound link is the "Click Here" anchor in the second paragraph, pointing to `https://paintersofdubai.com/wall-painting-dubai/`.
+- The page contains no phone number and no call button.
+- Animations include a shimmer headline, scroll progress bar, fade-in on scroll and hover effects. They are disabled automatically for users who prefer reduced motion.
